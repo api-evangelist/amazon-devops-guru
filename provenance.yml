@@ -216,11 +216,11 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-add-notification-channel-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-amazon-code-guru-profiler-integration-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-anomalous-log-group-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -228,98 +228,98 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-cloud-formation-cost-estimation-resource-collection-filter-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-cloud-formation-health-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-describe-account-health-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-describe-account-overview-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-describe-event-sources-config-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-describe-feedback-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-describe-organization-health-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-describe-organization-resource-collection-health-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-describe-resource-collection-health-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-describe-service-integration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-event-class-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-event-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-event-source-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-event-sources-config-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-event-time-range-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-get-cost-estimation-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-get-resource-collection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-insight-feedback-option-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-insight-health-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-insight-id-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-list-anomalous-log-groups-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-list-events-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-list-insights-closed-status-filter-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-list-monitored-resources-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-list-notification-channels-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-list-organization-insights-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-log-anomaly-showcase-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-logs-anomaly-detection-integration-config-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-notification-channel-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-notification-filter-config-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-ops-center-integration-config-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-ops-center-integration-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -333,8 +333,8 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-put-feedback-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-reactive-anomaly-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -345,20 +345,20 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-remove-notification-channel-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-resource-collection-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-resource-permission-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-resource-type-filters-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-search-organization-insights-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-service-collection-schema.json:
     method: unknown
     evidence: no authorship recorded
@@ -372,32 +372,32 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-start-cost-estimation-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-tag-collection-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-tag-cost-estimation-resource-collection-filters-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-tag-health-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-devops-guru-update-cloud-formation-collection-filter-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-update-event-sources-config-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-update-resource-collection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-update-service-integration-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-devops-guru-update-tag-collection-filters-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-structure/amazon-devops-guru-anomalous-log-group-structure.json:
     method: unknown
     evidence: no authorship recorded
@@ -470,6 +470,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -534,6 +537,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-devops-guru-lifecycle.yml:
